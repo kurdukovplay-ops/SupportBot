@@ -9,6 +9,10 @@ Telegram-бот поддержки для подростков. Работает
 - 📋 Помощь в сложных ситуациях
 - 💬 Полная конфиденциальность
 
+- ## Контакты
+- Telegram: [@KANEKANEDIT](https://t.me/KANEKANEDIT)
+- GitHub: [kurdukovplay-ops](https://github.com/kurdukovplay-ops)
+
 ## Команды
 - `/start` — запуск бота
 - `/help` — справка
